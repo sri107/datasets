@@ -1,0 +1,29 @@
+{
+  "name": "Performance Media Analytics Orchestrator",
+  "description": "Central coordinator for marketing science analysis across competitive, macroeconomic, website, media, forecasting, and experimental design domains.",
+  "version": "1.0.0",
+  "protocol_version": "0.3.0",
+  "capabilities": {
+    "multi_agent_coordination": true,
+    "parallel_execution": true,
+    "session_management": true,
+    "memory": true
+  },
+  "supported_input_types": ["text", "structured_query"],
+  "supported_output_types": ["text", "structured_response", "json"],
+  "endpoints": {
+    "invoke": "/invoke",
+    "health": "/health",
+    "agent_card": "/.well-known/agent-card.json",
+    "comprehensive": "/analyze/comprehensive"
+  },
+  "sub_agents": [
+    "competitive_research_agent",
+    "macroeconomic_research_agent",
+    "website_analytics_agent",
+    "media_performance_agent",
+    "forecasting_agent",
+    "experimental_design_agent"
+  ],
+  "default_port": 8000
+}

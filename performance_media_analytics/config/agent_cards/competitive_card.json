@@ -1,0 +1,38 @@
+{
+  "name": "Competitive Research Agent",
+  "description": "Specializes in competitive intelligence, ad library monitoring, trend analysis, and market positioning.",
+  "version": "1.0.0",
+  "protocol_version": "0.3.0",
+  "capabilities": {
+    "ad_library_search": true,
+    "trend_analysis": true,
+    "website_scraping": true,
+    "competitive_positioning": true
+  },
+  "supported_input_types": ["text", "structured_query"],
+  "supported_output_types": ["text", "structured_response", "json"],
+  "endpoints": {
+    "invoke": "/invoke",
+    "health": "/health",
+    "agent_card": "/.well-known/agent-card.json"
+  },
+  "tools": [
+    {
+      "name": "meta_ad_library_search",
+      "description": "Search Meta Ad Library for competitor advertisements"
+    },
+    {
+      "name": "google_trends_analysis",
+      "description": "Analyze Google Trends data for keywords and competitors"
+    },
+    {
+      "name": "scrape_competitor_website",
+      "description": "Scrape competitor website for offers, pricing, and messaging"
+    },
+    {
+      "name": "analyze_competitive_positioning",
+      "description": "Synthesize competitive positioning analysis"
+    }
+  ],
+  "default_port": 8001
+}

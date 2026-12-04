@@ -1,0 +1,166 @@
+{
+  "campaigns": {
+    "columns": [
+      "date",
+      "platform",
+      "account_id",
+      "campaign_id",
+      "campaign_name",
+      "campaign_type",
+      "objective",
+      "status",
+      "impressions",
+      "reach",
+      "frequency",
+      "clicks",
+      "cost",
+      "conversions",
+      "conversion_value",
+      "video_views",
+      "video_completions"
+    ],
+    "metrics": {
+      "impressions": "sum of impressions",
+      "reach": "sum of reach",
+      "frequency": "sum of impressions / sum of reach",
+      "clicks": "sum of clicks",
+      "ctr": "sum of clicks / sum of impressions * 100",
+      "cost": "sum of cost",
+      "cpc": "sum of cost / sum of clicks",
+      "cpm": "sum of cost / sum of impressions * 1000",
+      "conversions": "sum of conversions",
+      "cpa": "sum of cost / sum of conversions",
+      "cvr": "sum of conversions / sum of clicks * 100",
+      "roas": "sum of conversion_value / sum of cost",
+      "video_views": "sum of video_views",
+      "vtr": "sum of video_completions / sum of video_views * 100"
+    },
+    "dimensions": {
+      "platform": "Advertising platform (Facebook, Google, etc.)",
+      "campaign_type": "Type of campaign (Brand, Non-Brand, PLA, etc.)",
+      "objective": "Campaign objective (Conversions, Traffic, Awareness, etc.)",
+      "status": "Campaign status (Active, Paused, Completed)"
+    }
+  },
+  "creatives": {
+    "columns": [
+      "date",
+      "platform",
+      "campaign_id",
+      "ad_set_id",
+      "creative_id",
+      "creative_name",
+      "creative_type",
+      "headline",
+      "body",
+      "cta",
+      "image_url",
+      "video_url",
+      "impressions",
+      "clicks",
+      "cost",
+      "conversions",
+      "conversion_value",
+      "engagement",
+      "video_views",
+      "thruplay",
+      "video_p25",
+      "video_p50",
+      "video_p75",
+      "video_p100"
+    ],
+    "metrics": {
+      "impressions": "sum of impressions",
+      "clicks": "sum of clicks",
+      "ctr": "sum of clicks / sum of impressions * 100",
+      "cost": "sum of cost",
+      "cpc": "sum of cost / sum of clicks",
+      "engagement_rate": "sum of engagement / sum of impressions * 100",
+      "thruplay_rate": "sum of thruplay / sum of impressions * 100",
+      "video_completion_rate": "sum of video_p100 / sum of video_views * 100",
+      "conversions": "sum of conversions",
+      "cpa": "sum of cost / sum of conversions",
+      "roas": "sum of conversion_value / sum of cost"
+    },
+    "dimensions": {
+      "creative_type": "Type of creative (IMAGE, VIDEO, CAROUSEL, COLLECTION)",
+      "headline": "Ad headline text",
+      "body": "Ad body copy",
+      "cta": "Call-to-action button text"
+    }
+  },
+  "keywords": {
+    "columns": [
+      "date",
+      "platform",
+      "account_id",
+      "campaign_id",
+      "campaign_name",
+      "ad_group_id",
+      "ad_group_name",
+      "keyword",
+      "match_type",
+      "quality_score",
+      "impressions",
+      "impression_share",
+      "top_impression_share",
+      "absolute_top_impression_share",
+      "clicks",
+      "cost",
+      "conversions",
+      "conversion_value"
+    ],
+    "metrics": {
+      "impressions": "sum of impressions",
+      "impression_share": "avg of impression_share",
+      "top_impression_share": "avg of top_impression_share",
+      "abs_top_impression_share": "avg of absolute_top_impression_share",
+      "clicks": "sum of clicks",
+      "ctr": "sum of clicks / sum of impressions * 100",
+      "cost": "sum of cost",
+      "cpc": "sum of cost / sum of clicks",
+      "quality_score": "avg of quality_score",
+      "conversions": "sum of conversions",
+      "cpa": "sum of cost / sum of conversions",
+      "cvr": "sum of conversions / sum of clicks * 100",
+      "roas": "sum of conversion_value / sum of cost"
+    },
+    "dimensions": {
+      "match_type": "Keyword match type (Exact, Phrase, Broad)",
+      "keyword": "Keyword text",
+      "quality_score": "Google Ads quality score (1-10)"
+    }
+  },
+  "audiences": {
+    "columns": [
+      "date",
+      "platform",
+      "campaign_id",
+      "audience_id",
+      "audience_name",
+      "audience_type",
+      "age_range",
+      "gender",
+      "impressions",
+      "clicks",
+      "cost",
+      "conversions",
+      "conversion_value"
+    ],
+    "metrics": {
+      "impressions": "sum of impressions",
+      "clicks": "sum of clicks",
+      "ctr": "sum of clicks / sum of impressions * 100",
+      "cost": "sum of cost",
+      "cpc": "sum of cost / sum of clicks",
+      "conversions": "sum of conversions",
+      "cpa": "sum of cost / sum of conversions",
+      "roas": "sum of conversion_value / sum of cost"
+    },
+    "dimensions": {
+      "audience_type": "Type of audience (Remarketing, Lookalike, Interest, Custom)",
+      "age_range": "Age demographic range",
+      "gender": "Gender demographic"
+    }
+  }
+}

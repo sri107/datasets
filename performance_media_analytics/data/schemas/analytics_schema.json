@@ -1,0 +1,112 @@
+{
+  "sessions": {
+    "columns": [
+      "date",
+      "session_id",
+      "user_id",
+      "channel",
+      "source",
+      "medium",
+      "campaign",
+      "device_category",
+      "country",
+      "region",
+      "city",
+      "landing_page",
+      "exit_page",
+      "page_views",
+      "session_duration",
+      "bounced",
+      "transactions",
+      "revenue"
+    ],
+    "metrics": {
+      "sessions": "count of session_id",
+      "users": "count distinct user_id",
+      "pageviews": "sum of page_views",
+      "avg_session_duration": "avg of session_duration",
+      "bounce_rate": "sum of bounced / count of session_id",
+      "transactions": "sum of transactions",
+      "revenue": "sum of revenue",
+      "conversion_rate": "sum of transactions / count of session_id"
+    },
+    "dimensions": {
+      "date": "Date of the session",
+      "channel": "Marketing channel (Organic, Paid, Direct, etc.)",
+      "source": "Traffic source",
+      "medium": "Traffic medium",
+      "campaign": "Campaign name",
+      "device_category": "Device type (desktop, mobile, tablet)",
+      "country": "User country",
+      "region": "User region/state",
+      "city": "User city"
+    }
+  },
+  "products": {
+    "columns": [
+      "date",
+      "product_id",
+      "product_name",
+      "product_category",
+      "product_brand",
+      "product_views",
+      "cart_adds",
+      "cart_removals",
+      "purchases",
+      "quantity",
+      "revenue"
+    ],
+    "metrics": {
+      "product_views": "sum of product_views",
+      "cart_rate": "sum of cart_adds / sum of product_views",
+      "purchase_rate": "sum of purchases / sum of cart_adds",
+      "revenue": "sum of revenue",
+      "aov": "sum of revenue / sum of purchases",
+      "units_per_transaction": "sum of quantity / sum of purchases"
+    },
+    "dimensions": {
+      "product_id": "Unique product identifier",
+      "product_name": "Product display name",
+      "product_category": "Product category hierarchy",
+      "product_brand": "Product brand name"
+    }
+  },
+  "events": {
+    "columns": [
+      "date",
+      "session_id",
+      "user_id",
+      "event_name",
+      "event_category",
+      "event_action",
+      "event_label",
+      "event_value",
+      "page_path"
+    ],
+    "metrics": {
+      "total_events": "count of event_name",
+      "unique_events": "count distinct event_name per session",
+      "event_value": "sum of event_value"
+    }
+  },
+  "conversions": {
+    "columns": [
+      "date",
+      "session_id",
+      "user_id",
+      "transaction_id",
+      "channel",
+      "campaign",
+      "revenue",
+      "tax",
+      "shipping",
+      "items_purchased"
+    ],
+    "metrics": {
+      "transactions": "count of transaction_id",
+      "revenue": "sum of revenue",
+      "aov": "sum of revenue / count of transaction_id",
+      "items_per_order": "sum of items_purchased / count of transaction_id"
+    }
+  }
+}
